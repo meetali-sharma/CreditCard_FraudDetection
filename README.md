@@ -12,8 +12,11 @@ The objective of this project is to identify fraudulent credit card transactions
 
 # Project Steps:
  Step 1: Data Preprocessing – Handled missing values, scaled numerical features, and balanced data using SMOTE.
+ 
  Step 2: EDA – Explored transaction patterns, class imbalance, and feature correlations.
+ 
  Step 3: Feature Engineering – Created derived features and encoded variables for model compatibility.
+
  Step 4: Model Training & Evaluation – Trained models (Logistic Regression, Random Forest, Decision Tree, Gradient Boosting, XGBoost) and compared results using Accuracy, Precision, Recall, F1-score, and ROC-AUC.
 
 # Additional Information:
